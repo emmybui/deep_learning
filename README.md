@@ -100,15 +100,15 @@ Văn bản: Paraphrase thủ công, back-translation (VI → EN → VI)
 ┌─────────────────────────────────────────────────────────────┐
 │                        ViFood-VQA (Hướng A)                 │
 │                                                             │
-│  [Ảnh] ──► EfficientNet-B4 ──► Image Feature (1792-d)      │
+│  [Ảnh] ──► EfficientNet-B4 ──► Image Feature (1792-d)       │
 │                                        │                    │
 │                                      Fusion                 │
 │                                   (Concat +                 │
 │                                   Co-Attention)             │
 │                                        │                    │
-│  [Câu hỏi] ──► PhoBERT ──► Text Feature (768-d)            │
+│  [Câu hỏi] ──► PhoBERT ──► Text Feature (768-d)             │
 │                                        │                    │
-│                             ┌──────────┴──────────┐        │
+│                             ┌──────────┴──────────┐         │
 │                         LSTM Decoder        Transformer     │
 │                           (Config A1)       Decoder         │
 │                                            (Config A2)      │
@@ -310,13 +310,13 @@ python app.py
 ```
 ViFood-VQA/
 │
-├── data/
-│   ├── images/                  # Ảnh gốc
-│   ├── annotations/
-│   │   ├── train.json
-│   │   ├── val.json
-│   │   └── test.json
-│   └── processed/               # Dữ liệu đã tiền xử lý
+├── Dataset/
+│   ├── Test/                  
+│   ├── Validate/
+│   ├── Train/
+│   ├── test.csv
+│   ├── train.csv
+│   └── val.csv         
 │
 ├── src/
 │   ├── models/
